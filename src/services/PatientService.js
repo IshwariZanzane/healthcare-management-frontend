@@ -1,19 +1,19 @@
-import axios from 'axios';
+import axiosInstance from './axiosInstance';
 
-const API_URL = 'http://localhost:8080/patients';
+const API_URL = '/patients';
 
 export const getPatients = () => {
-    return axios.get(API_URL);
+    return axiosInstance.get(API_URL);
 };
 
 export const createPatient = (patient) => { 
-    return axios.post(API_URL, patient);    
+    return axiosInstance.post(API_URL, patient);    
 }
 
 export const getPatientById = (patientId) => {
-    return axios.get(`${API_URL}/${patientId}`);
+    return axiosInstance.get(`${API_URL}/${patientId}`);
 }
 
 export const updatePatient = (patientId, patient) => {
-    return axios.put(`${API_URL}/${patientId}`, patient);
+    return axiosInstance.put(`${API_URL}/${patientId}`, patient);
 }
