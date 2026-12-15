@@ -1,9 +1,7 @@
 import { useState } from 'react';
-import axios from 'axios';
+import axiosInstance from '../../services/axiosInstance';
 import { updateDoctor } from '../../services/DoctorService';
 import '../patients/AddPatientForm.css';
-
-const BASE = 'http://localhost:8080';
 
 const initialState = { email: '', password: '', name: '', department: '', speciality: '', education: '', mobileNo: '' };
 
@@ -36,13 +34,13 @@ function DoctorFormModal({ onClose, onDoctorAdded, onDoctorUpdated, doctor }) {
                 onDoctorUpdated(res.data);
             } else {
                 // Step 1: create user with DOCTOR role
-                const userRes = await axios.post(`${BASE}/users`, {
+                const userRes = await axiosInstance.post('/users', {
                     email: form.email,
                     password: form.password,
                     role: 'DOCTOR'
                 });
                 // Step 2: create doctor linked to that user
-                const doctorRes = await axios.post(`${BASE}/doctors`, {
+                const doctorRes = await axiosInstance.post('/doctors', {
                     userId: userRes.data.userId,
                     name: form.name,
                     department: form.department,

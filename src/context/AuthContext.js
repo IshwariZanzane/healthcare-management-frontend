@@ -18,8 +18,17 @@ export function AuthProvider({ children }) {
         setUser(null);
     };
 
+    const updateToken = (newToken) => {
+        setUser((prev) => {
+            if (!prev) return prev;
+            const updated = { ...prev, token: newToken };
+            localStorage.setItem('hms_user', JSON.stringify(updated));
+            return updated;
+        });
+    };
+
     return (
-        <AuthContext.Provider value={{ user, login, logout }}>
+        <AuthContext.Provider value={{ user, login, logout, updateToken }}>
             {children}
         </AuthContext.Provider>
     );
