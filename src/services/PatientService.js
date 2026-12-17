@@ -17,3 +17,7 @@ export const getPatientById = (patientId) => {
 export const updatePatient = (patientId, patient) => {
     return axiosInstance.put(`${API_URL}/${patientId}`, patient);
 }
+
+export const deletePatient = (patientId) => {
+    return axiosInstance.delete(`${API_URL}/${patientId}`);
+}

@@ -10,7 +10,7 @@
     padding: 0 32px;
     gap: 40px;
     z-index: 100;
-    box-shadow: 0 2px 16px rgba(13, 71, 161, 0.3);
+    box-shadow: 0 2px 16px rgba(136, 14, 79, 0.3);
 }
 
 .navbar-brand {
@@ -65,7 +65,7 @@
 }
 
 .admin-badge {
-    background: linear-gradient(135deg, var(--accent), #0097A7);
+    background: linear-gradient(135deg, var(--accent), #E91E8C);
     color: #fff;
     padding: 5px 14px;
     border-radius: 20px;

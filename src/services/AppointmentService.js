@@ -1,6 +1,6 @@
 import axiosInstance from './axiosInstance';
 
-const API_URL = '/appointment';
+const API_URL = '/appointments';
 
 export const getAppointments = () => axiosInstance.get(API_URL);
 export const getAppointmentsByDoctor = (doctorId) => axiosInstance.get(`${API_URL}/doctor/${doctorId}`);

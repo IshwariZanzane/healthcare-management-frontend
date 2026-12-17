@@ -5,28 +5,28 @@
 }
 
 :root {
-  --primary:        #1565C0;
-  --primary-dark:   #0D47A1;
-  --primary-light:  #1E88E5;
-  --accent:         #00ACC1;
-  --bg:             #EEF2F7;
+  --primary:        #C2185B;
+  --primary-dark:   #880E4F;
+  --primary-light:  #E91E8C;
+  --accent:         #F48FB1;
+  --bg:             #FFF0F5;
   --surface:        #FFFFFF;
-  --border:         #DDE3EC;
-  --text:           #1A2B3C;
-  --text-muted:     #607D8B;
+  --border:         #F8BBD9;
+  --text:           #2D1B24;
+  --text-muted:     #9E6B7E;
   --danger:         #E53935;
   --success:        #2E7D32;
   --radius:         10px;
-  --shadow:         0 4px 16px rgba(21, 101, 192, 0.10);
-  --shadow-hover:   0 8px 24px rgba(21, 101, 192, 0.16);
+  --shadow:         0 4px 16px rgba(194, 24, 91, 0.10);
+  --shadow-hover:   0 8px 24px rgba(194, 24, 91, 0.16);
 }
 
 body {
   font-family: 'Segoe UI', Roboto, sans-serif;
   background: var(--bg);
   background-image:
-    radial-gradient(ellipse at 20% 20%, rgba(21, 101, 192, 0.06) 0%, transparent 60%),
-    radial-gradient(ellipse at 80% 80%, rgba(0, 172, 193, 0.05) 0%, transparent 60%);
+    radial-gradient(ellipse at 20% 20%, rgba(194, 24, 91, 0.05) 0%, transparent 60%),
+    radial-gradient(ellipse at 80% 80%, rgba(244, 143, 177, 0.06) 0%, transparent 60%);
   background-attachment: fixed;
   color: var(--text);
   font-size: 16px;
