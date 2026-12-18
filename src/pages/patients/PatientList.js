@@ -62,15 +62,16 @@ function PatientList() {
                                 <th>Email</th>
                                 <th>Mobile</th>
                                 <th>Gender</th>
-                                <th>Blood Group</th>
+                                <th>Age</th>
                                 <th>Birth Date</th>
+                                <th>Blood Group</th>
                                 <th>Actions</th>
                             </tr>
                         </thead>
                         <tbody>
                             {patients.length === 0 ? (
                                 <tr>
-                                    <td colSpan="7" className="empty-msg">No patients found</td>
+                                    <td colSpan="9" className="empty-msg">No patients found</td>
                                 </tr>
                             ) : (
                                 patients.map((patient, index) => (
@@ -80,10 +81,11 @@ function PatientList() {
                                         <td>{patient.email}</td>
                                         <td>{patient.mobileNo}</td>
                                         <td>{patient.gender}</td>
+                                        <td>{patient.age}</td>
+                                        <td>{patient.birthDate}</td>
                                         <td>
                                             <span className="blood-badge">{patient.bloodGroup}</span>
                                         </td>
-                                        <td>{patient.birthDate}</td>
                                         <td>
                                             <button className="btn-view" title="View Patient" onClick={() => setSelectedPatient(patient)}>
                                                 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">

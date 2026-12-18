@@ -38,6 +38,10 @@ function PatientDetailModal({ patient, onClose }) {
                                     <span className="detail-value">{patient.birthDate}</span>
                                 </div>
                                 <div className="detail-item">
+                                    <span className="detail-label">Age</span>
+                                    <span className="detail-value">{patient.age} years</span>
+                                </div>
+                                <div className="detail-item">
                                     <span className="detail-label">Blood Group</span>
                                     <span className="blood-badge">{patient.bloodGroup}</span>
                                 </div>
